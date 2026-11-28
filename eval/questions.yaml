@@ -1,0 +1,5 @@
+# Replace [] with a list using this shape and your report's own values.
+# - question: "Total revenue 2023?"
+#   pages: [42]
+#   expected_value: "1,234 in thousands"
+[]

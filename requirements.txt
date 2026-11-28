@@ -1,0 +1,12 @@
+pymupdf
+pdfplumber
+sentence-transformers
+numpy
+pandas
+rank-bm25
+networkx>=3.4
+spacy
+typer
+requests
+pytest
+pyyaml
